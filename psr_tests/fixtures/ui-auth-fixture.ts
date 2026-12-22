@@ -16,6 +16,14 @@ export async function signIn(page: Page) {
     attempt++;
 
     await page.goto(process.env.DEV_PSR_UI_LOGIN_URL!);
+    const partnerSignInLink = page.getByRole('link', {
+      name: 'Sign in with a NOMIS, nDelius or partner organisation account',
+      exact: true,
+    });
+    if (await partnerSignInLink.isVisible()) {
+      await partnerSignInLink.click();
+    }
+
     await page.fill('#username', process.env.DEV_PSR_UI_USERNAME!);
     await page.fill('#password', process.env.DEV_PSR_UI_PASSWORD!);
     await page.getByRole('button', { name: 'Sign in' }).click();
