@@ -84,9 +84,9 @@ Current coverage includes API checks, direct-route UI page tests, an offence-ana
 - Offence analysis
 - Defendant behaviour and lifestyle assessment
 - Risk analysis
-- Sentencing proposal, including the conditional custodial-sentence field
+- Sentencing proposal, including custodial-sentence choices, conditional impact, validation, character limits, and persistence
 - Sources of information, including predefined selections, custom source add/remove, validation, persistence, and character-limit behavior
-- Offence analysis autosave triggers
+- Offence analysis and Sentencing proposal autosave triggers
 - E2E journey through Sentencing proposal and Sources of information to Review your progress
 
 ## Run Commands
